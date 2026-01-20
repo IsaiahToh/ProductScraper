@@ -12,6 +12,7 @@ env/
 govtech_products.json
 govtech_products.csv
 govtech_products.xlsx
+~$*.xlsx
 
 # OS files
 .DS_Store
